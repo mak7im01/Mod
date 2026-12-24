@@ -1,9 +1,9 @@
 {
-  "enabled": false,
-  "version": "3.0.0",
+  "enabled": true,
+  "version": "3.3.0",
   "title": "Доступно обновление!",
-  "message": "Вышла новая версия мода — рекомендуется обновиться для получения исправлений и новых функций.",
-  "downloadUrl": "https://github.com/Vzlomhik2005/Yandex-Music-Mod/releases/download/v2.23.2/YandexMusicMod_Setup.exe",
+  "message": "Вышла новая версия мода — рекомендуем обновиться для получения новых функций и исправлений. В этом релизе вас ждут полноценный раздел "Расширения" с 11 готовыми модулями, поддержка Linux, обновленные эффекты интерфейса и множество фиксов.",
+  "downloadUrl": "https://github.com/Vzlomhik2005/Yandex-Music-Mod/releases/download/3.3.0/Setup.5.113.2.3.3.0.Release.exe",
   "buttonText": "Скачать обновление",
   "align": "left"
 }
